@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kapriel Ordering System</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><span class="logo" aria-hidden="true">K</span><div><b>Kapriel</b><small>Filipino Kitchen</small></div></div>
+    <nav id="nav" role="tablist" aria-label="Sections"></nav>
+    <div class="side-foot"><label for="staff">Signed in as</label><select id="staff"></select></div>
+  </aside>
+  <div class="content">
+    <header class="bar"><div><h1 id="title"></h1><p class="subtitle" id="subtitle"></p></div><span class="date" id="date"></span></header>
+    <main id="main"></main>
+  </div>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" aria-live="polite"></div>
+
+<!-- Load order matters: helpers, abstract/base classes, subclasses, system, interface -->
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/models/Person.js"></script>
+<script src="js/models/Customer.js"></script>
+<script src="js/models/Staff.js"></script>
+<script src="js/models/MenuItem.js"></script>
+<script src="js/models/FoodItem.js"></script>
+<script src="js/models/Payment.js"></script>
+<script src="js/models/CashPayment.js"></script>
+<script src="js/models/GCashPayment.js"></script>
+<script src="js/models/Order.js"></script>
+<script src="js/KaprielSystem.js"></script>
+<script src="js/ui/views.js"></script>
+<script src="js/ui/app.js"></script>
+</body>
+</html>
